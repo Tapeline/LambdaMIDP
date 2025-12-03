@@ -1,0 +1,9 @@
+MIDlet-1: LambdaApp,/me/tapeline/lambda/lambda.png,me.tapeline.lambda.LambdaApp
+MIDlet-Jar-URL: Lambda.jar
+Nokia-UI-Enhancement: FullScreenTextBox
+MIDlet-Icon: /me/tapeline/lambda/lambda.png
+MicroEdition-Configuration: CLDC-1.1
+MIDlet-Version: 1.0.0
+MIDlet-Name: Lambda
+MIDlet-Vendor: Tapeline
+MicroEdition-Profile: MIDP-2.1
